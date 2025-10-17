@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dots And Boxes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page currPage" id="startPage">
+        <h1>Dots And Boxes</h1>
+        <img src="preview.png" alt="">
+        <button id="playButton" class="utilityButtons">PLAY</button>
+    </div>
+    <div class="page" id="namePage">
+        <div class="nameMain">
+            <h1>ENTER NAMES</h1>    
+            <label for="p1name">Player 1</label>
+            <input type="text" name="p1name" id="p1name">
+            <label for="p2name">Player 2</label>
+            <input type="text" name="p2name" id="p2name">
+        </div>
+        <button id="startButton" class="utilityButtons">Start Game</button>
+    </div>
+    <div class="page" id="gamePage">
+        <div id="scores">
+            <div id="left" class="left blueTurn">
+                <img src="avatar1.png" alt="">
+                <div class="player-info">
+                    <div id="namePlayer1" class="player-name">Player 1</div>
+                    <div class="player-score">Score: <span id="scoreBlue">0</span></div>
+                </div>
+            </div>
+            <div id="gameMessage" class="vs">VS</div>
+            <div id="right" class="right">
+                <img src="avatar2.png" alt="">
+                <div class="player-info">
+                    <div id="namePlayer2" class="player-name">Player 2</div>
+                    <div class="player-score">Score: <span id="scorePink">0</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="board">
+            <div id="tiles"></div>
+
+            <div id="lines">
+                <div id="verticalLines"></div>
+                
+                <div id="horizontalLines"></div>
+            </div>
+
+            <div id="dots"></div>
+
+            <div id="bars">
+                <div id="verticalBars"></div>
+                
+                <div id="horizontalBars"></div>
+            </div>
+
+        </div>
+        <div class="buttons">
+            <button id="backButton" class="utilityButtons">Back</button>
+            <button id="resetButton" class="utilityButtons">Reset Game</button>
+        </div>
+    </div>
+</body>
+</html>
